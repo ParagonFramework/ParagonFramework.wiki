@@ -15,8 +15,6 @@ Welcome to Project Paragon Framework
 
 + fh-hagenberg.at
   - [PIMCore Plugin (Productive)](http://193.170.192.154/plugin/ParagonFramework)
-  - [PIMCore (Productive)](http://193.170.192.154/)
-  - [PHPMyAdmin](http://193.170.192.154:81/)
 
 + pimcore.org
   - [PIMCore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
