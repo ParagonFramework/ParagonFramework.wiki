@@ -23,4 +23,4 @@ Kurzbeschreibung der Methode 2
 ```
 
 ### Siehe auch
-* [ParagonFramework_ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)
+* [Andere Klasse](Klassenvorlage)
