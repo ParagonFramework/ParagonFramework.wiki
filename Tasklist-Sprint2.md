@@ -25,7 +25,7 @@ Passt die TODO-Liste dynamisch an das Array an, das übergeben wird (kommt von g
 
 ### [User::getPermissions()](User-getPermissions) returns array (rework) - TT: 1H ✓
 
-```
+```php
         $list = new User_Permission_Definition_List();
         $items = $list->load();
         foreach($items as $permissionDefinition) {
