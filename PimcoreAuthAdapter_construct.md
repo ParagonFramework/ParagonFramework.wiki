@@ -28,4 +28,4 @@ public function init()
 ```
 
 ### Siehe auch
-* [ParagonFramework_Models_User](ParagonFramework_Models_User)
+* [PimcoreAuthAdapter](PimcoreAuthAdapter)
