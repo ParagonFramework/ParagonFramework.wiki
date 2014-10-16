@@ -1,5 +1,5 @@
 ### Methodensignaturen
-```
+```php
 /**
  * @return mixed
  */
