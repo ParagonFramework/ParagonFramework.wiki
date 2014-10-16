@@ -1,7 +1,7 @@
 ﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
 
 ### Methodensignatur
-``` php
+```php
 // Hier Signatur mit phpDocumentator-Kommentar einfügen, Beispiel:
 
 /**
@@ -15,7 +15,7 @@ public function bar($foo)
 ```
 
 ### Anwendungsbeispiel
-``` php
+```php
 // Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
 ```
 
