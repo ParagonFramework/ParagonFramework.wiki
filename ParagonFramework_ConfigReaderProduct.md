@@ -7,7 +7,7 @@
 
 ### Methoden
 
-#### [ConfigReaderProduct::__construct($name, $product)](ConfigReader-__contruct)
+#### [ConfigReaderProduct::__construct($name, $product)](ConfigReaderProduct-__contruct)
 
 #### [Getters](ConfigReaderProduct-Getters)
 
