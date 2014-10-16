@@ -17,3 +17,6 @@ $authAdapter = new PimcoreAuthAdapter($username, $password);
 $auth = Zend_Auth::getInstance();
 $result = $auth->authenticate($authAdapter);
 ```
+
+### Siehe auch
+* [PimcoreAuthAdapter](PimcoreAuthAdapter)
