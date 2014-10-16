@@ -7,11 +7,9 @@
 
 ### Methoden
 
-#### [ConfigReader::getInstance()](ConfigReader-getInstance)
+#### [ConfigReaderProduct::__construct($name, $product)](ConfigReader-__contruct)
 
-#### [ConfigReader::getProductByGroup($role)](ConfigReader-getProductByGroup)
-
-#### [ConfigReader::getGroupsByUser($user)](ConfigReader-getGroupsByUser)
+#### [Getters](ConfigReaderProduct-Getters)
 
 ### Anwendungsbeispiel
 ```php
