@@ -1,7 +1,7 @@
 Retourniert ein Produkt über seine ID.
 
 ### Methodensignatur
-```
+```php
 /**
  * Returns a single product based on a given id.
  * 
