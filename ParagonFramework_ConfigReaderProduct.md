@@ -17,4 +17,4 @@
 ```
 
 ### Siehe auch
-* [ParagonFramework_ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)
+* [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
