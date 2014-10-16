@@ -18,7 +18,7 @@ Kurzbeschreibung der Methode 1
 Kurzbeschreibung der Methode 2
 
 ### Anwendungsbeispiel
-``` php
+```php
 // Hier Beispiel zu Verwendung der Klasse (Konstruktion etc.) einfügen
 ```
 
