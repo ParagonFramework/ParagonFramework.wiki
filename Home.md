@@ -4,11 +4,11 @@ Welcome to Project Paragon Framework
 #### [Benutzerdokumentation](Benutzerdokumentation)
 
 #### Useful Links:
-+ GITLab
++ GitHub
   - [PIMCore Stack (Windows)](pimcore-stack-windows)
   - [PIMCore Plugin Development](pimcore-development)
   - [PIMCore Plugin Testing](pimcore-testing)
-  - [Task Sprint2](Tasklist-Sprint2)
+  - [Tasklist Sprint2](Tasklist-Sprint2)
 
   - [Code Snippets](page-snippets)
   - [TWIG template engine](twig-template-engine)
