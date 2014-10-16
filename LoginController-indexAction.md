@@ -1,7 +1,7 @@
 Setzt Parameter vom Controller in die View.
 
 ### Methodensignatur
-```
+```php
 /**
  * Sets parameter into view
  */
