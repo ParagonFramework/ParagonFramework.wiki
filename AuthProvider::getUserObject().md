@@ -2,7 +2,7 @@
 
 ### Methodensignatur
 ```php
-// Hier Signatur mit phpDocumentator-Kommentar einfügen
+private function getUserObject($pimcoreUser)
 ```
 
 ### Anwendungsbeispiel
