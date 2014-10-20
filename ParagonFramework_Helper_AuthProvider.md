@@ -11,9 +11,9 @@ Der AuthProvider dient dazu, um:
 
 Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
 
-#### [AuthProvider::getUserObject($pimcoreUser)](PimcoreAuthAdapter_construct)
+#### [AuthProvider::getUserObject($pimcoreUser)](AuthProvider_getUserObject)
 
-Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
+
 
 #### [AuthProvider::authenticate()](PimcoreAuthAdapter_authenticate)
 
