@@ -3,14 +3,14 @@ Setzt Parameter vom Controller in die View. Weiters wird die Login Funktion (Use
 
 ### Methoden
 
-#### [ParagonFramework_LoginController::indexAction()](LoginController-indexAction)
+#### [LoginController::indexAction()](LoginController-indexAction)
 
 Setzt Parameter vom Controller in die View.
 
-#### [ParagonFramework_LoginController::loginAction()](LoginController-loginAction)
+#### [LoginController::loginAction()](LoginController-loginAction)
 
 Überprüft Username und Passwort vom User. 
 
-#### [ParagonFramework_LoginController::logoutAction()](LoginController-logoutAction)
+#### [LoginController::logoutAction()](LoginController-logoutAction)
 
 Loggt den Benutzer aus und leitet ihn auf die Login-Seite weiter.
