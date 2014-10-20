@@ -13,9 +13,6 @@ Welcome to Project Paragon Framework
   - [Code Snippets](page-snippets)
   - [TWIG template engine](twig-template-engine)
 
-+ fh-hagenberg.at
-  - [PIMCore Plugin (Productive)](http://193.170.192.154/plugin/ParagonFramework)
-
 + pimcore.org
   - [PIMCore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
   - [PIMCore Issue Tracking](http://www.pimcore.org/issues)
