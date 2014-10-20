@@ -11,4 +11,4 @@
 ```
 
 ### Siehe auch
-* [ParagonFramework_AutProvider](ParagonFramework_AutProvider)
+* [ParagonFramework_Helper_AuthProvider](ParagonFramework_Helper_AuthProvider)
