@@ -1,17 +1,21 @@
 ### Beschreibung
 
-Der PimcoreAuthAdapter dient dazu, um: 
+Der AuthProvider dient dazu, um: 
 * zu prüfen ob eine gültige Session existiert
   * ja: Benutzer kann auf die ihm erlaubten Seiten (über Permissions definiert) zugreifen
   * nein: Benutzer muss sich einloggen und der Adapter verwaltet die Prüfung auf einen gültigen Login. Wenn der Login gültig ist, so wird eine Session angelegt.
 
 ### Methoden
 
-#### [PimcoreAuthAdapter::__construct($username, $password)](PimcoreAuthAdapter_construct)
+#### [AuthProvider::__construct($username, $password)](PimcoreAuthAdapter_construct)
 
 Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
 
-#### [PimcoreAuthAdapter::authenticate()](PimcoreAuthAdapter_authenticate)
+#### [AuthProvider::getUserObject($pimcoreUser)](PimcoreAuthAdapter_construct)
+
+Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
+
+#### [AuthProvider::authenticate()](PimcoreAuthAdapter_authenticate)
 
 Es wird geprüft, ob der aktuelle User gültig ist.
 
@@ -20,7 +24,7 @@ Es wird geprüft, ob der aktuelle User gültig ist.
 $username = $this->getRequest()->getParam('username', '');
 $password = $this->getRequest()->getParam('password', '');
 
-$authAdapter = new PimcoreAuthAdapter($username, $password);
+$authAdapter = new AuthProvider($username, $password);
 $auth = Zend_Auth::getInstance();
 $result = $auth->authenticate($authAdapter);
 
