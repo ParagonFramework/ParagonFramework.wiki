@@ -11,7 +11,7 @@
         * Exception
             * *PermissionException*
         * Helper
-            * *[AuthProvider](PimcoreAuthAdapter)*
+            * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
         * models
             * [User](ParagonFramework_Models_User)
         * ~~Wrapper~~
