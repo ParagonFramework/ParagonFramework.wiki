@@ -53,7 +53,7 @@ The Config file consists of three parts:
         "translator": [
             "user1",
             "user2"
-        ]
+        ],
         "technical operator": [
             "user1"
         ]
