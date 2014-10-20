@@ -13,7 +13,6 @@
         * Helper
             * *[AuthProvider](PimcoreAuthAdapter)*
         * models
-            * *[Product](ParagonFramework_Models_Product)*
             * [User](ParagonFramework_Models_User)
         * ~~Wrapper~~
             * ~~Factory~~
