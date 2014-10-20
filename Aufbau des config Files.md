@@ -62,7 +62,6 @@ The Config file consists of three parts:
                 "technical_operator",
                 "translator"
             ]
-
         }
     },
     "Groups": {
