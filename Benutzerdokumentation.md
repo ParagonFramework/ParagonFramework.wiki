@@ -15,8 +15,8 @@
         * models
             * *[Product](ParagonFramework_Models_Product)*
             * [User](ParagonFramework_Models_User)
-        * Wrapper
-            * *Factory*
+        * ~~Wrapper~~
+            * ~~Factory~~
         * ~~AbstractWrapper~~
         * *[ConfigReader](ParagonFramework_ConfigReader)*
         * *[ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)*
