@@ -21,7 +21,7 @@ The Config file consists of three parts:
 ```
 * Groups:
   This defines the available groups and associates the users with the specific groups. So one user could be in several groups and can access all views, which are associated with his groups. The user can switch views after login.
-```
+```json
     "Groups": {
         "asdf": [
             "admin"
