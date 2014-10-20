@@ -17,8 +17,8 @@
             * [User](ParagonFramework_Models_User)
         * Wrapper
             * *Factory*
-        * *AbstractWrapper*
+        * ~~AbstractWrapper~~
         * *[ConfigReader](ParagonFramework_ConfigReader)*
         * *[ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)*
-        * *PimcoreWrapper*
+        * ~~PimcoreWrapper~~
         * [Plugin](ParagonFramework_Plugin)
