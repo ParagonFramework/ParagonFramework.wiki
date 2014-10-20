@@ -1,0 +1,51 @@
+The Config file consists of three parts:
+* Provider:
+  This section defines the desired authentication provider, this could be the provider of ParagonFramework. 
+* Views: 
+  Lists the available views for the user of this plugin. The structure of one view should be like this:
+```
+        "nameOfTheView": {
+            "Template": "path/to/the/productView/template",
+            "Product": "whichProductShouldBeUsed",
+            "Select": [
+                "TheDesired",
+                "ColumnsOfTheProduct"
+            ],
+            "Where": {
+                "TheConditionWhenAProductHasToBeDone": null
+            },
+            "Groups": [
+                "WhichGroupIsThisViewAssosiatedWith"
+            ]
+        }
+```
+* Groups:
+  This defines the available groups and associates the users with the specific groups. So one user could be in several groups and can access all views, which are associated with his groups. The user can switch views after login.
+
+### Example
+```
+{
+    "Provider": "ParagonFramework_Helper_AuthProvider",
+    "Views": {
+        "MyObject_ProductView": {
+            "Template": "static/templates/MyObject_ProductView",
+            "Product": "Object_Product",
+            "Select": [
+                "Name",
+                "Image"
+            ],
+            "Where": {
+                "status": null
+            },
+            "Groups": [
+                "asdf"
+            ]
+        }
+    },
+    "Groups": {
+        "asdf": [
+            "admin"
+        ]
+    }
+}
+```
