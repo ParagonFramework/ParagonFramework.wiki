@@ -36,7 +36,7 @@ The Config file consists of three parts:
     "Views": {
         "MyObject_ProductView": {
             "Template": "static/templates/MyObject_ProductView",
-            "Product": "Object_Product",
+            "Objects": "Product_Object",
             "Select": [
                 "Name",
                 "Image"
@@ -45,8 +45,24 @@ The Config file consists of three parts:
                 "status": null
             },
             "Groups": [
+                "technical_operator"
+            ]
+        },
+        "MySecondObject_ProductView": {
+            "Template": "static/templates/MySecondObject_ProductView",
+            "Objects" : "SecondProduct_Object",
+            "Select": [
+                "Name",
+                "ShortDescription"
+            ],
+            "Where": {
+                "GermanTranslation": null
+            },
+            "Groups": [
+                "technical_operator",
                 "translator"
             ]
+
         }
     },
     "Groups": {
@@ -54,7 +70,7 @@ The Config file consists of three parts:
             "user1",
             "user2"
         ],
-        "technical operator": [
+        "technical_operator": [
             "user1"
         ]
     }
