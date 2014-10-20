@@ -1,6 +1,8 @@
 #### [Vorlagen für Dokumentation](Dokuvorlagen)
 
 ### Inhalt
+* Konfiguration
+    * [Aufbau des config-Files](Aufbau_des_config-Files)
 * controllers
     * [LoginController](ParagonFramework_LoginController)
     * *[IndexController](ParagonFramework_IndexController)*
