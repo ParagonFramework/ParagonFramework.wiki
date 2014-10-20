@@ -9,7 +9,7 @@ Setzt Parameter vom Controller in die View.
 
 #### [LoginController::loginAction()](LoginController-loginAction)
 
-Überprüft Username und Passwort vom User. 
+Überprüft Username und Passwort vom User.
 
 #### [LoginController::logoutAction()](LoginController-logoutAction)
 
