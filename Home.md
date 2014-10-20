@@ -8,10 +8,8 @@ Welcome to Project Paragon Framework
   - [PIMCore Stack (Windows)](pimcore-stack-windows)
   - [PIMCore Plugin Development](pimcore-development)
   - [PIMCore Plugin Testing](pimcore-testing)
-  - [Tasklist Sprint2](Tasklist-Sprint2)
-
   - [Code Snippets](page-snippets)
-  - [TWIG template engine](twig-template-engine)
+  - [Tasklist Sprint2](Tasklist-Sprint2)
 
 + pimcore.org
   - [PIMCore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
