@@ -45,7 +45,7 @@ The Config file consists of three parts:
                 "status": null
             },
             "Groups": [
-                "asdf"
+                "translator"
             ]
         }
     },
