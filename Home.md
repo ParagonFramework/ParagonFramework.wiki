@@ -5,16 +5,16 @@ Welcome to Project Paragon Framework
 
 #### Useful Links:
 + GitHub
-  - [PIMCore Stack (Windows)](pimcore-stack-windows)
-  - [PIMCore Plugin Development](pimcore-development)
-  - [PIMCore Plugin Testing](pimcore-testing)
+  - [pimcore Stack (Windows)](pimcore-stack-windows)
+  - [pimcore Plugin Development](pimcore-development)
+  - [pimcore Plugin Testing](pimcore-testing)
   - [Code Snippets](page-snippets)
   - [Tasklist Sprint2](Tasklist-Sprint2)
 
 + pimcore.org
-  - [PIMCore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
-  - [PIMCore Issue Tracking](http://www.pimcore.org/issues)
+  - [pimcore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
+  - [pimcore Issue Tracking](http://www.pimcore.org/issues)
 
 + localhost
- + [PIMCore Plugin (Development)](http://localhost/plugin/ParagonFramework)
- + [PIMCore (Development)](http://localhost/)
+  - [pimcore Plugin (Development)](http://localhost/plugin/ParagonFramework)
+  - [pimcore (Development)](http://localhost/)
