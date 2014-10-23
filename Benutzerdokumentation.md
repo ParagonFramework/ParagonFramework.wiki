@@ -14,7 +14,7 @@
             * *PermissionException*
         * Helper
             * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
-        * models
+        * Models
             * [User](ParagonFramework_Models_User)
         * *[ConfigReader](ParagonFramework_ConfigReader)*
         * *[ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)*
