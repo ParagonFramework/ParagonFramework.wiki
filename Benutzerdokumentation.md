@@ -17,10 +17,6 @@
             * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
         * models
             * [User](ParagonFramework_Models_User)
-        * ~~Wrapper~~
-            * ~~Factory~~
-        * ~~AbstractWrapper~~
         * *[ConfigReader](ParagonFramework_ConfigReader)*
         * *[ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)*
-        * ~~PimcoreWrapper~~
         * [Plugin](ParagonFramework_Plugin)
