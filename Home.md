@@ -18,4 +18,3 @@ Welcome to Project Paragon Framework
 + localhost
  + [PIMCore Plugin (Development)](http://localhost/plugin/ParagonFramework)
  + [PIMCore (Development)](http://localhost/)
- + [PHPMyAdmin](http://localhost/pma)
