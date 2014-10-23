@@ -15,9 +15,9 @@ Verweist auf den Detail View eines Produkts, wo es bearbeitet werden kann. Die P
 
 Retourniert ein Produkt über seine Id.
 
-#### Noch nicht (vollständig) implementiert
-
 #### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
+
+#### Noch nicht (vollständig) implementiert
 
 #### [ParagonFramework_IndexController::getNavigationHTMLAction()](IndexController-getNavigationHTMLAction)
 
