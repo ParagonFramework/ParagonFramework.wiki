@@ -3,7 +3,6 @@
 ### Inhalt
 * Konfiguration
     * [Aufbau des config-Files](Aufbau des config-Files)
-
 * controllers
     * [LoginController](ParagonFramework_LoginController)
     * *[IndexController](ParagonFramework_IndexController)*
