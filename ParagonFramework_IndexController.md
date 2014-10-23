@@ -17,7 +17,7 @@ Retourniert ein Produkt über seine Id.
 
 #### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
 
-#### Noch nicht (vollständig) implementiert
+#### Nicht implementiert
 
 #### [ParagonFramework_IndexController::getNavigationHTMLAction()](IndexController-getNavigationHTMLAction)
 
