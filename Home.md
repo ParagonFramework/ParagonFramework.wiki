@@ -8,6 +8,13 @@ Pfad zu Konstanten von Pimcore:
 /pimcore/config/texts/startup.php
 ```
 
+Pfad vom File anpassen
+```
+cd /var/www/website/var/plugins/
+mkdir ParagonFramework/
+cp /var/www/plugins/ParagonFramework/static/json/config.json var/www/website/var/plugins/ParagonFramework/
+```
+
 #### Useful Links:
 + GitHub
   - [pimcore Stack (Windows)](pimcore-stack-windows)
