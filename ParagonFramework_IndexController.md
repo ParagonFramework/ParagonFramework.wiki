@@ -5,7 +5,7 @@ Der IndexController wird für die Aufbereitung der Daten der Index Seite verwend
 
 #### [ParagonFramework_IndexController::indexAction()](IndexController-indexAction)
 
-Lädt die zuständigen Produkte des Users, erstellt einen Paginator, berechnet die fehlenden Felder der Product Klasse aus pimcor und setzt sie in das Typ Feld.
+Lädt die zuständigen Produkte des Users, erstellt einen Paginator, berechnet die fehlenden Felder der Product-Klasse aus pimcore und setzt sie in das Typ Feld.
 
 #### [ParagonFramework_IndexController::editAction()](IndexController-editAction)
 
