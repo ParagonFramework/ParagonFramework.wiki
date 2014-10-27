@@ -16,6 +16,6 @@
             * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
         * Models
             * [User](ParagonFramework_Models_User)
-        * *[ConfigReader](ParagonFramework_ConfigReader)*
-        * *[ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)*
+        * [ConfigReader](ParagonFramework_ConfigReader)
+        * [ConfigReaderView](ParagonFramework_ConfigReaderView)
         * [Plugin](ParagonFramework_Plugin)
