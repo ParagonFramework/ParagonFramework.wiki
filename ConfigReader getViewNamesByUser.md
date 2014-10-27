@@ -3,7 +3,8 @@ Returns all the views which are associated with this user.
 ### Methodensignatur
 ```php
 /**
- * Returns the ViewNames
+ * Returns the views to the user
+ * @param $user
  * @return string[]
  */
 public function getViewNamesByUser(ParagonFramework_Models_User $user)
