@@ -18,4 +18,4 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 ```
 
 ### Siehe auch
-* [ParagonFramework_ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)
+* [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
