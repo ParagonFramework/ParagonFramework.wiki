@@ -2,6 +2,11 @@ Welcome to Project Paragon Framework
 ---
 
 #### [Benutzerdokumentation](Benutzerdokumentation)
+#### Useful Infos:
+Pfad zu Konstanten von Pimcore:
+```
+/pimcore/config/texts/startup.php
+```
 
 #### Useful Links:
 + GitHub
