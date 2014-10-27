@@ -1,13 +1,8 @@
-﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
+The constructor of the ConfigReaderView parses the json file and stores the information in the associated variables in the class.  This variables could be accessed through the getter.
 
 ### Methodensignatur
 ```php
-// Hier Signatur mit phpDocumentator-Kommentar einfügen
-```
-
-### Anwendungsbeispiel
-```php
-// Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
+public function __construct($name, $view) {
 ```
 
 ### Siehe auch
