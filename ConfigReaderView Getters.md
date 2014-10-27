@@ -18,4 +18,4 @@ public function getWhere();
 ```
 
 ### Siehe auch
-* [ParagonFramework_ConfigReaderProduct](ParagonFramework_ConfigReaderProduct)
+* [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
