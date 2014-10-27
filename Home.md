@@ -11,8 +11,8 @@ Pfad zu Konstanten von Pimcore:
 Pfad vom File anpassen (In Console posten und done)
 ```
 cd /var/www/website/var/plugins/
-mkdir ParagonFramework/
-cp /var/www/plugins/ParagonFramework/static/json/config.json var/www/website/var/plugins/ParagonFramework/
+mkdir ParagonFramework/cp /var/www/plugins/ParagonFramework/static/json/config.json /var/www/website/…
+…var/plugins/ParagonFramework/config.json
 ```
 
 #### Useful Links:
