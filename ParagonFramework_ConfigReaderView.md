@@ -7,9 +7,9 @@
 
 ### Methoden
 
-#### [ConfigReaderProduct::__construct($name, $product)](ConfigReaderProduct-__contruct)
+#### [ConfigReaderView::__construct($name, $product)](ConfigReaderView-__contruct)
 
-#### [Getters](ConfigReaderProduct-Getters)
+#### [Getters](ConfigReaderView-Getters)
 
 ### Anwendungsbeispiel
 ```php
