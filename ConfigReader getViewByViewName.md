@@ -17,3 +17,4 @@ $configReaderView = $configReader->getViewByViewName($userViewName);
 
 ### Siehe auch
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
+* [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
