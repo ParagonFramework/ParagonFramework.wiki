@@ -3,9 +3,10 @@
 ### Methodensignatur
 ```php
 /**
+ * Returns the ViewNames
  * @return string[]
  */
-public function getGroupsByUser(ParagonFramework_Models_User $user)
+public function getViewNamesByUser(ParagonFramework_Models_User $user)
 ```
 
 ### Anwendungsbeispiel
