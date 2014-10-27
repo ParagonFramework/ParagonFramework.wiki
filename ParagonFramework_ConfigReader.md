@@ -10,7 +10,7 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 
 #### [ConfigReader::getViewByViewName($viewName)](ConfigReader-getViewByViewName)
 
-#### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getViewByViewName)
+#### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getViewNamesByUser)
 
 ### Anwendungsbeispiel
 ```php
