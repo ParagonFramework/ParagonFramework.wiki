@@ -8,7 +8,7 @@ Pfad zu Konstanten von Pimcore:
 /pimcore/config/texts/startup.php
 ```
 
-Pfad vom File anpassen
+Pfad vom File anpassen (In Console posten und done)
 ```
 cd /var/www/website/var/plugins/
 mkdir ParagonFramework/
