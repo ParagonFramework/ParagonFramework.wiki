@@ -3,10 +3,10 @@
 ### Methodensignatur
 ```php
 /**
-  * 
-  * @param string $role
-  * @return ParagonFramework_ConfigReaderView[]
-  */
+ * 
+ * @param string $role
+ * @return ParagonFramework_ConfigReaderView[]
+ */
 public function getViewByViewName($viewName)
 ```
 
