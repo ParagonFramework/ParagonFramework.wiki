@@ -6,9 +6,9 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 
 #### [ConfigReader::getInstance()](ConfigReader-getInstance)
 
-#### [ConfigReader::getViewByViewName($role)](ConfigReader-getProductByGroup)
+#### [ConfigReader::getViewByViewName($viewName)](ConfigReader-getViewByViewName)
 
-#### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getGroupsByUser)
+#### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getViewByViewName)
 
 ### Anwendungsbeispiel
 ```php
