@@ -1,4 +1,4 @@
-﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
+Gets an the specific reader for a view by its name in the config file.
 
 ### Methodensignatur
 ```php
@@ -12,7 +12,7 @@ public function getViewByViewName($viewName)
 
 ### Anwendungsbeispiel
 ```php
-// Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
+        $configReaderViews = $configReader->getViewNamesByUser($user);
 ```
 
 ### Siehe auch
