@@ -19,7 +19,7 @@ public function getSelect();
 public function getWhere();
 
 /**
- * returns the assosiated Pimcore Product
+ * Returns the assosiated Pimcore Product
  * @return array
  */
 public function getProduct();
