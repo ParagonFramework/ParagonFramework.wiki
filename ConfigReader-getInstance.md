@@ -1,4 +1,4 @@
-﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
+﻿Returns an instance of the ConfigReader for further use in this class. A singleton is used at this point.
 
 ### Methodensignatur
 ```php
@@ -10,7 +10,7 @@ public static function getInstance()
 
 ### Anwendungsbeispiel
 ```php
-// Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
+$configReader = ParagonFramework_ConfigReader::getInstance();
 ```
 
 ### Siehe auch
