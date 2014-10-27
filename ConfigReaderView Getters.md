@@ -15,6 +15,16 @@ public function getSelect();
  */
 public function getWhere();
 
+/**
+ * @return array
+ */
+public function getProduct();
+
+/**
+ * Returns the Template Path of this view (no default yet)
+ * @return array
+ */
+public function getTemplate()
 ```
 
 ### Siehe auch
