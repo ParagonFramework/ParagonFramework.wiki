@@ -4,6 +4,8 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 
 ### Methoden
 
+#### [ConfigReader::__construct()](ConfigReader-__construct)
+
 #### [ConfigReader::getInstance()](ConfigReader-getInstance)
 
 #### [ConfigReader::getViewByViewName($viewName)](ConfigReader-getViewByViewName)
