@@ -1,17 +1,14 @@
 ### Beschreibung
 
-* Hier Anwendungsfälle dieser Klasse auflisten.
-* Anwendungsfall 1
-  * Anwendungfall 1.1
-* Anwendungsfall 2
+The ConfigReader is used for the read and parse the configuration file of the plugin.
 
 ### Methoden
 
 #### [ConfigReader::getInstance()](ConfigReader-getInstance)
 
-#### [ConfigReader::getProductByGroup($role)](ConfigReader-getProductByGroup)
+#### [ConfigReader::getViewByViewName($role)](ConfigReader-getProductByGroup)
 
-#### [ConfigReader::getGroupsByUser($user)](ConfigReader-getGroupsByUser)
+#### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getGroupsByUser)
 
 ### Anwendungsbeispiel
 ```php
