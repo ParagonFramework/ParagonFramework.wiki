@@ -12,7 +12,7 @@ public function getViewByViewName($viewName)
 
 ### Anwendungsbeispiel
 ```php
-        $configReaderViews = $configReader->getViewNamesByUser($user);
+$configReaderViews = $configReader->getViewNamesByUser($user);
 ```
 
 ### Siehe auch
