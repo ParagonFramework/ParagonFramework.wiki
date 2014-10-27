@@ -1,4 +1,4 @@
-﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
+Returns all the views which are associated with this user.
 
 ### Methodensignatur
 ```php
@@ -11,7 +11,7 @@ public function getViewNamesByUser(ParagonFramework_Models_User $user)
 
 ### Anwendungsbeispiel
 ```php
-// Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
+$configReaderViews = $configReader->getViewNamesByUser($user);
 ```
 
 ### Siehe auch
