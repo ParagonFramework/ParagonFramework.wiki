@@ -1,9 +1,6 @@
 ### Beschreibung
 
-* Hier Anwendungsfälle dieser Klasse auflisten.
-* Anwendungsfall 1
-  * Anwendungfall 1.1
-* Anwendungsfall 2
+The ConfigReaderView represents a reader for a already specified view (specified at the construction of an instance of this class). It enables you to read properties specified in the config file in a comfortable way.
 
 ### Methoden
 
