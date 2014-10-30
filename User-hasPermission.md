@@ -1,6 +1,6 @@
 Checks if the user has a specific permission.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Checks if the user has the permission $perm. If the permission does not exists an exception is thrown.
@@ -12,12 +12,12 @@ Checks if the user has a specific permission.
 public function hasPermission($perm)
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $user = ZendAuth::getIdentity();
 $qrCodes = $user->hasPermission("qr_codes");
 ```
 
-### Siehe auch
+### See also
 * [User](ParagonFramework_Models_User)
 * [User::getPermissions()](User-getPermissions)
