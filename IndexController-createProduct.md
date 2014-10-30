@@ -1,6 +1,6 @@
 Soll ein Produkt im pimcore erstellen. Funktioniert noch nicht!
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Creates a new product based on some necessary parameters, and saves
@@ -9,5 +9,5 @@ Soll ein Produkt im pimcore erstellen. Funktioniert noch nicht!
 public function createProduct()
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_IndexController](ParagonFramework_IndexController)
