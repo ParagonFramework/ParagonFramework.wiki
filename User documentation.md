@@ -3,7 +3,7 @@
 ### Contents
 #### Tutorial
 * Configuration
-    * [Configuration file](Configuration file)
+    * [Structure of the Configuration file](Structure of the Configuration file)
 
 #### Classes/methods
 * controllers
