@@ -1,7 +1,7 @@
-### Beschreibung
+### Description
 Der IndexController wird für die Aufbereitung der Daten der Index Seite verwendet.
 
-### Methoden
+### Methods
 
 #### [ParagonFramework_IndexController::indexAction()](IndexController-indexAction)
 
@@ -17,7 +17,7 @@ Retourniert ein Produkt über seine Id.
 
 #### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
 
-#### Nicht implementiert
+#### Not implemented
 
 #### [ParagonFramework_IndexController::getNavigationHTMLAction()](IndexController-getNavigationHTMLAction)
 
