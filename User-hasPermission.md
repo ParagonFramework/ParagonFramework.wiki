@@ -1,4 +1,4 @@
-Ermöglicht die Abfrage, ob eine einzelne Berechtigung für einen Benutzer gesetzt ist.
+Checks if the user has a specific permission.
 
 ### Methodensignatur
 ```php
