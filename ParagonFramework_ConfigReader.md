@@ -13,4 +13,5 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 #### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getViewNamesByUser)
 
 ### See also
+* [Structure of the Configuration file](Structure of the Configuration file)
 * [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
