@@ -1,6 +1,6 @@
 Verweist auf den Detailansicht eines Produkts, wo es bearbeitet werden kann. Die Produkt-ID wird per Post mitgegeben.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Redirects to edit product view.
@@ -8,5 +8,5 @@ Verweist auf den Detailansicht eines Produkts, wo es bearbeitet werden kann. Die
 public function editAction() 
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_IndexController](ParagonFramework_IndexController)
