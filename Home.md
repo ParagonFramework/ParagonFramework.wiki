@@ -9,11 +9,24 @@ Pfad zu Konstanten von Pimcore:
 /pimcore/config/texts/startup.php
 ```
 
-Pfad vom File anpassen (In Console posten und done)
-```
+# Config Kopieren
+
+## copy-file.sh erstellen (Terminal)
+- nano copy-file.sh
+- Dateiinhalt
+```bash
+#!/bin/bash
+
 cd /var/www/website/var/plugins/
-mkdir ParagonFramework/
+mkdir -p ParagonFramework
 cp /var/www/plugins/ParagonFramework/static/json/config.json /var/www/website/var/plugins/ParagonFramework/config.json
+```
+- Strg + O (Speichern im nano mit `Strg + O`)
+
+## Kopieren (Terminal)
+
+```bash
+sh copy-file.sh
 ```
 
 #### Useful Links
