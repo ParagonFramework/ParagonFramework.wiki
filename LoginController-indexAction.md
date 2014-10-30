@@ -1,6 +1,6 @@
 Setzt Parameter vom Controller in die View.
 
-### Signatur
+### Signature
 ```php
 /**
  * Sets parameter into view
