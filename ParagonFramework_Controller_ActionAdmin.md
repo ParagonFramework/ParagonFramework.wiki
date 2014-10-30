@@ -1,11 +1,10 @@
-### Beschreibung
+### Description
 
 Überschreibt die Methode init() der Klasse Pimcore_Controller_Action.
 
 Die init-Methode wird vom Zend-Framework aufgerufen, da diese Klasse von Pimcore_Controller_Action abgeleitet ist.
 
-
-### Methoden
+### Methods
 
 #### [ActionAdmin::init()](ActionAdmin-init) 
 
