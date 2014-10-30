@@ -1,7 +1,8 @@
 Welcome to Project Paragon Framework
 ---
 
-#### [Benutzerdokumentation](Benutzerdokumentation)
+#### [User documentation](User documentation)
+
 #### Useful Infos:
 Pfad zu Konstanten von Pimcore:
 ```
