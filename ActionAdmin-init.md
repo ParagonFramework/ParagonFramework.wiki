@@ -1,12 +1,12 @@
-Handhabt die Weiterleitung des Users zwischen den Pages. Wenn keine gültige Session für den User vorhanden ist, wird er auf die Login-Seite verwiesen. Ansonsten kann die gewünschte Seite geladen werden.
+Redirects to the login page if the authentication failed or not valid session exists. Otherwise the requested page will be loaded.
 
-### Methodensignatur
+### Signature
 ```php
 /**
- * get called from Zend before other method or action calls
- * checks if the session is valid otherwise redirects to login page
+ * Gets called from Zend before other methods or actions are called.
+ * Checks if the session is valid, otherwise redirects to login page.
  */
 public function init()
 ```
-### Siehe auch
+### See also
 * [ParagonFramework_Controller_ActionAdmin](ParagonFramework_Controller_ActionAdmin)
