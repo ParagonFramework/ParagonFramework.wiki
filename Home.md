@@ -3,7 +3,7 @@ Welcome to Project Paragon Framework
 
 #### [User documentation](User documentation)
 
-#### Useful Infos:
+#### Useful Infos
 Pfad zu Konstanten von Pimcore:
 ```
 /pimcore/config/texts/startup.php
@@ -16,7 +16,7 @@ mkdir ParagonFramework/
 cp /var/www/plugins/ParagonFramework/static/json/config.json /var/www/website/var/plugins/ParagonFramework/config.json
 ```
 
-#### Useful Links:
+#### Useful Links
 + GitHub
   - [pimcore Stack (Windows)](pimcore-stack-windows)
   - [pimcore Plugin Development](pimcore-development)
