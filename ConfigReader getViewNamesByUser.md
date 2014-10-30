@@ -1,6 +1,6 @@
 Returns all the views which are associated with this user.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Returns the views to the user
@@ -10,10 +10,10 @@ Returns all the views which are associated with this user.
 public function getViewNamesByUser(ParagonFramework_Models_User $user)
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $configReaderViews = $configReader->getViewNamesByUser($user);
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
