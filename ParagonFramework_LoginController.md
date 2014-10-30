@@ -3,14 +3,14 @@ Setzt Parameter vom Controller in die View. Weiters wird die Login Funktion (Use
 
 ### Methods
 
-#### [LoginController::indexAction()](LoginController-indexAction)
+#### LoginController::indexAction()
 
-Setzt Parameter vom Controller in die View.
+Sets parameters from the controller into the view.
 
-#### [LoginController::loginAction()](LoginController-loginAction)
+#### LoginController::loginAction()
 
-Überprüft Username und Passwort vom User.
+Checks username and password from User
 
-#### [LoginController::logoutAction()](LoginController-logoutAction)
+#### LoginController::logoutAction()
 
-Loggt den Benutzer aus und leitet ihn auf die Login-Seite weiter.
+Signs out the user (clears the current identity from Zend_Auth and destroys the session), then forwards the user to the login page.
