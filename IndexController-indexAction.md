@@ -1,7 +1,7 @@
 Ladet die Produkte aus pimcore und erstellt einen Paginator. 
 Weiters werden die fehlenden Felder festgestellt ung in das Type Feld reingesetzt.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Loads products from pimcore and sets paginator. Evaluate missing fields and sets reason into type.
@@ -9,6 +9,5 @@ Weiters werden die fehlenden Felder festgestellt ung in das Type Feld reingesetz
 public function indexAction() 
 ```
 
-
-### Siehe auch
+### See also
 * [ParagonFramework_IndexController](ParagonFramework_IndexController)
