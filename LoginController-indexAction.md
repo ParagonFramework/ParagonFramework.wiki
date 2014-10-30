@@ -1,6 +1,6 @@
 Setzt Parameter vom Controller in die View.
 
-### Methodensignatur
+### Signatur
 ```php
 /**
  * Sets parameter into view
@@ -8,5 +8,5 @@ Setzt Parameter vom Controller in die View.
 public function indexAction()
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_LoginController](ParagonFramework_LoginController)
