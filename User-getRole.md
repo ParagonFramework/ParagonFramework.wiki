@@ -1,4 +1,4 @@
-Ermöglicht die Abfrage der aktuell ausgewählten Rolle eines Benutzers (aus Datenbank/Cookies).
+Returns the current role of the user (saved int the database/cookies).
 
 ### Methodensignatur
 ```php
