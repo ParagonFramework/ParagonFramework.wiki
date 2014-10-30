@@ -1,5 +1,4 @@
-Ladet die Produkte aus pimcore und erstellt einen Paginator. 
-Weiters werden die fehlenden Felder festgestellt ung in das Type Feld reingesetzt.
+Loads products which have to be edited by the user from pimcore and sets the paginator. Checks for missing fields and sets the status accordingly.
 
 ### Signature
 ```php
