@@ -3,7 +3,7 @@ Changes the current role of the user.
 ### Remarks
 The method ```Zend_Session::destroy()``` must not be called, otherwise the current role will not be saved.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * sets the role as preferred and stores it in session
@@ -12,13 +12,13 @@ The method ```Zend_Session::destroy()``` must not be called, otherwise the curre
 public function setRole($role)
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $user = ParagonFramework_Models_User::getUser();
 $user->setRole('glossary');
 ```
 
-### Siehe auch
+### See also
 * [User](ParagonFramework_Models_User)
 * [User::getRole()](User-getRole)
 * [User::getProductsByRole()](User-getProductsByRole)
