@@ -21,4 +21,4 @@
             * [User](ParagonFramework_Models_User)
         * [ConfigReader](ParagonFramework_ConfigReader)
         * [ConfigReaderView](ParagonFramework_ConfigReaderView)
-        * [Plugin](ParagonFramework_Plugin)
+        * ParagonFramework_Plugin
