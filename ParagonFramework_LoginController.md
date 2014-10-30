@@ -1,7 +1,7 @@
-### Beschreibung
+### Description
 Setzt Parameter vom Controller in die View. Weiters wird die Login Funktion (Username und Passwort Prüfung) erfüllt, sowie beim Logout die Session zerstört und ausgeloggt. Abgeleitet von Pimcore_Controller_Action, Actions werden von diesem aufgerufen.
 
-### Methoden (in Arbeit)
+### Methods
 
 #### [LoginController::indexAction()](LoginController-indexAction)
 
