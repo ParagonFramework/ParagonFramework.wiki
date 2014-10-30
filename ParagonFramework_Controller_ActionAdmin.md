@@ -1,11 +1,9 @@
 ### Description
 
-Überschreibt die Methode init() der Klasse Pimcore_Controller_Action.
-
-Die init-Methode wird vom Zend-Framework aufgerufen, da diese Klasse von Pimcore_Controller_Action abgeleitet ist.
+Overwrites the inherited method Pimcore_Controller_Action::init() which is called by the Zend Framework.
 
 ### Methods
 
 #### [ActionAdmin::init()](ActionAdmin-init) 
 
-Leitet auf die Login-Seite um, falls die Authentifizierung nicht erfolgreich war oder keine gültige Session vorhanden ist.
+Redirects to the login page if the authentication failed or not valid session exists.
