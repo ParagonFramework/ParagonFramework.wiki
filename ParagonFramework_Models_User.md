@@ -1,9 +1,9 @@
-### Beschreibung
+### Description
 
 * Abfragen von benutzerspezifischen Daten (ID, Nutzername, Passwort, E-Mail, Berechtigungen etc.)
 * Benutzt Implementierungen von [PimcoreAuthAdapter](PimcoreAuthAdapter), um Daten zu ermittelt.
 
-### Methoden
+### Methods
 
 #### [Getters](User-Getters)
 
@@ -27,7 +27,7 @@ Ermöglicht das Setzen der zu verwendenden Rolle eines Benutzers.
 
 Liefert die aktuelle Zend-Identität.
 
-#### Noch nicht implementiert
+#### Not implemented
 
 #### [ParagonFramework_Models_User::getRightsByProduct(Product)](User-getRightsByProduct)
 
@@ -35,5 +35,5 @@ eher getRightsByObject(), eventuell auch getRightsForProductsByCategory()
 
 #### [ParagonFramework_Models_User::getProductsByRole(Role)](User-getProductsByRole)
 
-### Siehe auch
+### See also
 * [PimcoreAuthAdapter](PimcoreAuthAdapter)
