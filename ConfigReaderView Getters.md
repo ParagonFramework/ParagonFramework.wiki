@@ -1,4 +1,4 @@
-### Methodensignaturen
+### Signatures
 ```php
 /**
  * Returns the name of current the view
@@ -31,5 +31,5 @@ public function getProduct();
 public function getTemplate()
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
