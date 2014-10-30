@@ -1,4 +1,4 @@
-Ermöglicht die Abfrage aller Berechtigungen eines Benutzers.
+Returns all permissions of the user.
 
 ### Methodensignatur
 ```php
