@@ -3,13 +3,13 @@ Prepares the data for the index page.
 
 ### Methods
 
-#### [ParagonFramework_IndexController::indexAction()](IndexController-indexAction)
+#### ParagonFramework_IndexController::indexAction()
 
 Loads products which have to be edited by the user from pimcore and sets the paginator. Checks for missing fields and sets the status accordingly.
 
-#### [ParagonFramework_IndexController::editAction()](IndexController-editAction)
+#### ParagonFramework_IndexController::editAction()
 
-Redirects to the detail view/edit page of a product where it can be edited.
+Redirects to the detail view/edit page of a product where it can be edited. The product id must be provided per POST.
 
 #### [ParagonFramework_IndexController::getProductById($id)](IndexController-getProductById)
 
