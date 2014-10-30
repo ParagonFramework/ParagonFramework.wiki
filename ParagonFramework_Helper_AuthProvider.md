@@ -29,15 +29,15 @@ $result = $auth->authenticate($authAdapter);
 
 if (!$result->isValid())
 {
-    //forward für ungültigen Login
+    // forward for invalid login
     $this->forward("index", "login", "ParagonFramework", array("message" => "Invalid username or password"));
 }
 else
 {
-    //forward für gültigen Login
+    // forward for valid login
     $this->redirect("/plugin/ParagonFramework/index/index");
  }
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_LoginController](ParagonFramework_LoginController)
