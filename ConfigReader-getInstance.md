@@ -1,6 +1,6 @@
 ﻿Returns an instance of the ConfigReader for further use in this class. A singleton is used at this point.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * @return ParagonFramework_ConfigReader
@@ -8,10 +8,10 @@
 public static function getInstance()
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $configReader = ParagonFramework_ConfigReader::getInstance();
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
