@@ -1,7 +1,7 @@
 ### Description
 
-* Abfragen von benutzerspezifischen Daten (ID, Nutzername, Passwort, E-Mail, Berechtigungen etc.)
-* Benutzt Implementierungen von [PimcoreAuthAdapter](PimcoreAuthAdapter), um Daten zu ermittelt.
+* Provides access to user-specific data (ID, username, password, e-mail, permissions etc.)
+* Uses implementation of [PimcoreAuthAdapter](PimcoreAuthAdapter) to gain data
 
 ### Methods
 
@@ -9,23 +9,23 @@
 
 #### [ParagonFramework_Models_User::getPermissions()](User-getPermissions)
 
-Ermöglicht die Abfrage aller Berechtigungen eines Benutzers.
+Returns all permissions of the user.
 
 #### [ParagonFramework_Models_User::hasPermission($perm)](User-hasPermission)
 
-Ermöglicht die Abfrage, ob eine einzelne Berechtigung für einen Benutzer gesetzt ist.
+Checks if the user has a specific permission.
 
 #### [ParagonFramework_Models_User::getRole()](User-getRole)
 
-Ermöglicht die Abfrage der aktuell ausgewählten Rolle eines Benutzers (aus Datenbank/Cookies).
+Returns the current role of the user.
 
 #### [ParagonFramework_Models_User::setRole($role)](User-setRole)
 
-Ermöglicht das Setzen der zu verwendenden Rolle eines Benutzers.
+Changes the current role of the user.
 
 #### [ParagonFramework_Models_User::getUser()](User-getUser)
 
-Liefert die aktuelle Zend-Identität.
+Returns the current Zend identity.
 
 #### Not implemented
 
