@@ -1,6 +1,6 @@
 Überprüft Username und Passwort vom User.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Checks username and password from User
@@ -8,5 +8,5 @@
 public function loginAction()
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_LoginController](ParagonFramework_LoginController)
