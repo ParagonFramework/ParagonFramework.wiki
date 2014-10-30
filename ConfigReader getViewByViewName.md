@@ -1,6 +1,6 @@
 Gets an the specific reader for a view by its name in the config file.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Returns the view by its name in the config file
@@ -10,11 +10,11 @@ Gets an the specific reader for a view by its name in the config file.
 public function getViewByViewName($viewName)
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $configReaderView = $configReader->getViewByViewName($userViewName);
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
 * [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
