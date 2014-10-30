@@ -1,6 +1,6 @@
 Retourniert ein Produkt über seine ID.
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * Returns a single product based on a given id.
@@ -11,5 +11,5 @@ Retourniert ein Produkt über seine ID.
 public function getProductById($id) 
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_IndexController](ParagonFramework_IndexController)
