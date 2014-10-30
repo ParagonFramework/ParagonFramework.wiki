@@ -1,4 +1,4 @@
-### Methodensignaturen
+### Signatures
 ```php
 /**
  * @return mixed
@@ -32,5 +32,5 @@ public function getImage()
 
 ```
 
-### Siehe auch
+### See also
 * [ParagonFramework_Models_User](ParagonFramework_Models_User)
