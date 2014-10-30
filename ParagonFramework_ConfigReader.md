@@ -12,10 +12,5 @@ The ConfigReader is used for the read and parse the configuration file of the pl
 
 #### [ConfigReader::getViewNamesByUser($user)](ConfigReader-getViewNamesByUser)
 
-### Example
-```php
-// Hier Beispiel zu Verwendung der Klasse (Konstruktion etc.) einfügen
-```
-
 ### See also
 * [ParagonFramework_ConfigReaderView](ParagonFramework_ConfigReaderView)
