@@ -1,11 +1,11 @@
 ﻿Kurzbeschreibung der Methode, kann auf Klassenseite wiederverwendet werden.
 
-### Methodensignatur
+### Signature
 ```php
 // Hier Signatur mit phpDocumentator-Kommentar einfügen, Beispiel:
 
 /**
- * Descripe method functionality here.
+ * Describe method functionality here.
  * @param string $foo
  *
  * @return bool
@@ -14,11 +14,11 @@
 public function bar($foo)
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 // Hier ein Anwendungsbeispiel einfügen (Klasse erstellen, Methode aufrufen etc.)
 ```
 
-### Siehe auch
+### See also
 * [Klassenvorlage](Klassenvorlage)
 * [Klassenname::verwandteMethode()](Klassenname-verwandteMethode)
