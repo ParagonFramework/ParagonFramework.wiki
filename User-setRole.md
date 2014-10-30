@@ -1,7 +1,7 @@
 Changes the current role of the user.
 
-### Anmerkungen
-Die Methode ```Zend_Session::destroy()``` darf nicht aufgerufen werden, weil es dann nicht möglich ist, die Rolleneinstellungen zu speichern.
+### Remarks
+The method ```Zend_Session::destroy()``` must not be called, otherwise the current role will not be saved.
 
 ### Methodensignatur
 ```php
