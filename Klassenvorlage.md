@@ -1,11 +1,11 @@
-### Beschreibung
+### Description
 
 * Hier Anwendungsfälle dieser Klasse auflisten.
 * Anwendungsfall 1
   * Anwendungfall 1.1
 * Anwendungsfall 2
 
-### Methoden
+### Methods
 
 Hier public-Methoden inkluse Kurzbeschreibung auflisten:
 
@@ -17,10 +17,10 @@ Kurzbeschreibung der Methode 1
 
 Kurzbeschreibung der Methode 2
 
-### Anwendungsbeispiel
+### Example
 ```php
 // Hier Beispiel zu Verwendung der Klasse (Konstruktion etc.) einfügen
 ```
 
-### Siehe auch
+### See also
 * [Andere Klasse](Klassenvorlage)
