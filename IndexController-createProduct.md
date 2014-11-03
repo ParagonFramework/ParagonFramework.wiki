@@ -1,10 +1,10 @@
 Creates a new product based on the parameters. New product will be saved in the pimcore database.
 
 POST parameters which have to be set:
-name
-status
-category
-key
+* name
+* status
+* category
+* key
 
 ### Signature
 ```php
