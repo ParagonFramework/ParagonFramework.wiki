@@ -29,11 +29,11 @@ Returns the current Zend identity.
 
 #### Not implemented
 
-#### [ParagonFramework_Models_User::getRightsByProduct(Product)](User-getRightsByProduct)
+#### *ParagonFramework_Models_User::getRightsByProduct(Product)*
 
 eher getRightsByObject(), eventuell auch getRightsForProductsByCategory()
 
-#### [ParagonFramework_Models_User::getProductsByRole(Role)](User-getProductsByRole)
+#### *ParagonFramework_Models_User::getProductsByRole(Role)*
 
 ### See also
 * [PimcoreAuthAdapter](PimcoreAuthAdapter)
