@@ -13,6 +13,7 @@ Parameters are used for authentication.
 
 #### [AuthProvider::getUserObject($pimcoreUser)](AuthProvider_getUserObject)
 
+Private method used by authenticate.
 
 #### [AuthProvider::authenticate()](AuthProvider_authenticate)
 
