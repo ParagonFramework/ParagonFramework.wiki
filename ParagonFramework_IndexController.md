@@ -11,11 +11,11 @@ Loads products which have to be edited by the user from pimcore and sets the pag
 
 Redirects to the detail view/edit page of a product where it can be edited. The product id must be provided per POST.
 
-#### [ParagonFramework_IndexController::getProductById($id)](IndexController-getProductById)
+#### ParagonFramework_IndexController::getProductById($id)
 
 Returns a single product based on the given id.
 
-#### *[ParagonFramework_IndexController::createProduct()](IndexController-createProduct)*
+#### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
 
 #### Not implemented
 
