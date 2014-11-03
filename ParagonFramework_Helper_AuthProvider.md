@@ -1,15 +1,15 @@
 ### Description
 
-Der AuthProvider dient dazu, um: 
-* zu prüfen ob eine gültige Session existiert
-  * ja: Benutzer kann auf die ihm erlaubten Seiten (über Permissions definiert) zugreifen
-  * nein: Benutzer muss sich einloggen und der Adapter verwaltet die Prüfung auf einen gültigen Login. Wenn der Login gültig ist, so wird eine Session angelegt.
+The AuthProvider is used to: 
+* check if a valid session exists
+  * if a valid session exists: user can access pages he has permissions for
+  * otherwise: user has to log in and the adapter checks if the login was successful&mdash;in this case a session is created.
 
 ### Methods
 
 #### [AuthProvider::__construct($username, $password)](AuthProvider_construct)
 
-Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
+Parameters are used for authentication.
 
 #### [AuthProvider::getUserObject($pimcoreUser)](AuthProvider_getUserObject)
 
