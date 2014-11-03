@@ -31,6 +31,9 @@ sh copy-file.sh
 ##### New database connection to raspberry pi
 
 ```bash
+sudo nano /var/www/website/var/config/system.xml
+```
+```xml
 <database>
     <adapter>Mysqli</adapter>
     <params>
