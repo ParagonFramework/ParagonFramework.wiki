@@ -16,7 +16,7 @@ Redirects to the detail view/edit page of a product where it can be edited. The 
 Returns a single product based on the given id.
 
 #### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
-Creates and saves a product in the pimcore database. Currently added to our product definition - no different types.
+Creates and saves a product in the pimcore database. Currently added to our product definition&mdash;no different types.
 
 #### Not implemented
 
