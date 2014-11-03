@@ -36,4 +36,4 @@ eher getRightsByObject(), eventuell auch getRightsForProductsByCategory()
 #### *ParagonFramework_Models_User::getProductsByRole(Role)*
 
 ### See also
-* [PimcoreAuthAdapter](PimcoreAuthAdapter)
+* [ParagonFramework_Helper_AuthProvider](ParagonFramework_Helper_AuthProvider)
