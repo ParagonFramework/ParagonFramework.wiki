@@ -1,4 +1,4 @@
-Retourniert ein Produkt über seine ID.
+Returns a product by its ID.
 
 ### Signature
 ```php
