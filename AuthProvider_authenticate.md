@@ -1,7 +1,4 @@
-Der User wird über den Usernamen ermittelt. Wenn die Abfrage jedoch null liefert, so wird ein neues  Zend_Auth_Result(Zend_Auth_Result::FAILURE_IDENTITY_NOT_FOUND, null) zurückgegeben.
-Es wird das ermittelte mit dem Hash des berechneten Passwortes verglichen. In den folgenden Fällen wird das angegebene Element zurückgegeben:
- * Erfolgreich: Zend_Auth_Result(Zend_Auth_Result::SUCCESS, $userobject) wobei $userobject einem Objekt der Klasse User mit allen gesetzten Parametern entspricht
- * Fehler: Zend_Auth_Result(Zend_Auth_Result::FAILURE_CREDENTIAL_INVALID, null)
+Tries to get a user by the username an the password provided via the constructor. If no valid user object exists Zend_Auth_Result(Zend_Auth_Result::FAILURE, null) is returned. Otherwise a Paragon Framework user object will be stored in the session.
 
 ### Signature
 ```php
