@@ -7,16 +7,16 @@ Der AuthProvider dient dazu, um:
 
 ### Methods
 
-#### [AuthProvider::__construct($username, $password)](PimcoreAuthAdapter_construct)
+#### [AuthProvider::__construct($username, $password)](AuthProvider_construct)
 
 Übernimmt die Parameter in lokale Variablen, um den Authentifizierungsvorgang durchführen zu können.
 
 #### [AuthProvider::getUserObject($pimcoreUser)](AuthProvider_getUserObject)
 
 
-#### [AuthProvider::authenticate()](PimcoreAuthAdapter_authenticate)
+#### [AuthProvider::authenticate()](AuthProvider_authenticate)
 
-Es wird geprüft, ob der aktuelle User gültig ist.
+This method checks if the current user is valid.
 
 ### Example
 ```php
