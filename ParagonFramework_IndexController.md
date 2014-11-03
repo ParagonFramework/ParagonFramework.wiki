@@ -19,6 +19,6 @@ Returns a single product based on the given id.
 
 #### Not implemented
 
-#### ParagonFramework_IndexController::getNavigationHTMLAction()
+#### *ParagonFramework_IndexController::getNavigationHTMLAction()*
 
-#### ParagonFramework_IndexController::getContentHTMLAction()
+#### *ParagonFramework_IndexController::getContentHTMLAction()*
