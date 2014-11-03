@@ -3,7 +3,7 @@ Es wird das ermittelte mit dem Hash des berechneten Passwortes verglichen. In de
  * Erfolgreich: Zend_Auth_Result(Zend_Auth_Result::SUCCESS, $userobject) wobei $userobject einem Objekt der Klasse User mit allen gesetzten Parametern entspricht
  * Fehler: Zend_Auth_Result(Zend_Auth_Result::FAILURE_CREDENTIAL_INVALID, null)
 
-### Methodensignatur
+### Signature
 ```php
 /**
  * @return Zend_Auth_Result
@@ -11,12 +11,12 @@ Es wird das ermittelte mit dem Hash des berechneten Passwortes verglichen. In de
 public function authenticate()
 ```
 
-### Anwendungsbeispiel
+### Example
 ```php
 $authAdapter = new PimcoreAuthAdapter($username, $password);
 $auth = Zend_Auth::getInstance();
 $result = $auth->authenticate($authAdapter);
 ```
 
-### Siehe auch
+### See also
 * [PimcoreAuthAdapter](PimcoreAuthAdapter)
