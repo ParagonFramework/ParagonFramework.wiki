@@ -1,1 +1,1 @@
-[Home}(Home) • [Templates for documentation](Dokuvorlagen) • [Intern](Infos, Konfiguration und Links)
+[Home](Home) • [Templates for documentation](Dokuvorlagen) • [Intern](Infos, Konfiguration und Links)
