@@ -23,6 +23,3 @@ Welcome to Project Paragon Framework
         * [ConfigReader](ParagonFramework_ConfigReader)
         * [ConfigReaderView](ParagonFramework_ConfigReaderView)
         * *Plugin*
-
-#### [Templates for documentation](Dokuvorlagen)
-#### [Intern](Infos, Konfiguration und Links)
