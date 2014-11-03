@@ -1,7 +1,7 @@
 ### Description
 
 * Provides access to user-specific data (ID, username, password, e-mail, permissions etc.)
-* Uses implementation of [PimcoreAuthAdapter](PimcoreAuthAdapter) to gain data
+* Uses implementation of [AuthProvider](ParagonFramework_Helper_AuthProvider) to gain data
 
 ### Methods
 
