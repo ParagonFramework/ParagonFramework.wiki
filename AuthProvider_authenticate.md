@@ -19,4 +19,4 @@ $result = $auth->authenticate($authAdapter);
 ```
 
 ### See also
-* [PimcoreAuthAdapter](PimcoreAuthAdapter)
+* [ParagonFramework_Helper_AuthProvider](ParagonFramework_Helper_AuthProvider)
