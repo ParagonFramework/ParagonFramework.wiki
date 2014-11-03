@@ -20,8 +20,8 @@ Es wird geprüft, ob der aktuelle User gültig ist.
 
 ### Example
 ```php
-$username = $this->getRequest()->getParam('username', '');
-$password = $this->getRequest()->getParam('password', '');
+$username = $this->getRequest()->getParam("username", "");
+$password = $this->getRequest()->getParam("password", "");
 
 $authAdapter = new AuthProvider($username, $password);
 $auth = Zend_Auth::getInstance();
