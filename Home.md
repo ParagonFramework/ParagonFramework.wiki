@@ -25,3 +25,4 @@ Welcome to Project Paragon Framework
         * *Plugin*
 
 #### [Templates for documentation](Dokuvorlagen)
+#### [Intern](Infos, Konfiguration und Links)
