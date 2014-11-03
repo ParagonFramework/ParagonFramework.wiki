@@ -28,6 +28,22 @@ cp /var/www/plugins/ParagonFramework/static/json/config.json /var/www/website/va
 ```bash
 sh copy-file.sh
 ```
+##### New database connection to raspberry pi
+
+```bash
+<database>
+    <adapter>Mysqli</adapter>
+    <params>
+      <host>10.20.99.142</host>
+      <!-- <host>193.170.192.154</host> -->
+      <!-- <host>localhost</host> -->
+      <username>pimcore</username>
+      <password>WaterworksFL0W</password>
+      <dbname>pimcore</dbname>
+      <port>3306</port>
+    </params>
+  </database>
+```
 
 #### Useful Links
 + GitHub
