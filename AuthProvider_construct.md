@@ -17,4 +17,4 @@ $user = new ParagonFramework_Models_User($username, $password);
 ```
 
 ### See also
-* [PimcoreAuthAdapter](PimcoreAuthAdapter)
+* [ParagonFramework_Helper_AuthProvider](ParagonFramework_Helper_AuthProvider)
