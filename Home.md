@@ -9,9 +9,9 @@ Pfad zu Konstanten von Pimcore:
 /pimcore/config/texts/startup.php
 ```
 
-# Config Kopieren
+#### Config Kopieren
 
-## copy-file.sh erstellen (Terminal)
+##### copy-file.sh erstellen (Terminal)
 - nano copy-file.sh
 - Dateiinhalt
 ```bash
@@ -23,7 +23,7 @@ cp /var/www/plugins/ParagonFramework/static/json/config.json /var/www/website/va
 ```
 - Strg + O (Speichern im nano mit `Strg + O`)
 
-## Kopieren (Terminal)
+##### Kopieren (Terminal)
 
 ```bash
 sh copy-file.sh
