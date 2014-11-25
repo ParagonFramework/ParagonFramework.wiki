@@ -42,9 +42,3 @@ Returns a single product based on the given id.
 #### [ParagonFramework_IndexController::createProduct()](IndexController-createProduct)
 
 Creates and saves a product in the pimcore database. Currently added to our product definition&mdash;no different types.
-
-#### Not implemented
-
-#### *ParagonFramework_IndexController::getNavigationHTMLAction()*
-
-#### *ParagonFramework_IndexController::getContentHTMLAction()*
