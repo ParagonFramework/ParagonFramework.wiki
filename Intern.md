@@ -11,7 +11,6 @@ Pfad zu Konstanten von Pimcore:
   - [pimcore Plugin Testing](pimcore-testing)
   - [Code Snippets](page-snippets)
   - [Tasklist Sprint2](Tasklist-Sprint2)
-  - [Refactoring Candidates](Refactoring Candidates)
 
 + pimcore.org
   - [pimcore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
@@ -20,6 +19,9 @@ Pfad zu Konstanten von Pimcore:
 + localhost
   - [pimcore Plugin (Development)](http://localhost/plugin/ParagonFramework)
   - [pimcore (Development)](http://localhost/)
+
+#### Refactoring Candidates
+* ParagonFramework_IndexController::fetchAction()
 
 #### Config Kopieren
 
