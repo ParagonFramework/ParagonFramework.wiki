@@ -1,5 +1,6 @@
 ### Description
 Prepares the data for the index page.
+The [jqGrid](http://www.trirand.com/blog/) component is used for the index page.
 
 ### Methods
 
