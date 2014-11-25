@@ -11,6 +11,7 @@ Pfad zu Konstanten von Pimcore:
   - [pimcore Plugin Testing](pimcore-testing)
   - [Code Snippets](page-snippets)
   - [Tasklist Sprint2](Tasklist-Sprint2)
+  - [Refactoring Candidates](Refactoring Candidates)
 
 + pimcore.org
   - [pimcore Wiki (COFWF)](http://www.pimcore.org/wiki/pages/viewpage.action?pageId=12124257)
