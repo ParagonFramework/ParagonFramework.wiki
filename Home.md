@@ -5,6 +5,7 @@ Welcome to Project Paragon Framework
 #### Tutorial
 * Configuration
     * [Structure of the Configuration file](Structure of the Configuration file)
+    * [Structure of a Snipplet] (Structure of a Snipplet)
 
 #### Classes/methods
 * controllers
