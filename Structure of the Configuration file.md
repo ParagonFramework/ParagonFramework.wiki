@@ -1,7 +1,8 @@
+### Structure
 The Config file consists of three parts:
-* Provider:
+##### 1. Provider:
   This section defines the desired authentication provider, this could be the provider of ParagonFramework. 
-* Views: 
+##### 2. Views: 
   Lists the available views for the user of this plugin. The structure of one view should be like this:
 ```json
 "nameOfTheView": {
@@ -19,7 +20,7 @@ The Config file consists of three parts:
 	]
 }
 ```
-* Groups:
+##### 3. Groups:
   This defines the available groups and associates the users with the specific groups. So one user could be in several groups and can access all views, which are associated with his groups. The user can switch views after login.
 ```json
 "Groups": {
