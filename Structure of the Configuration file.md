@@ -78,3 +78,4 @@ The Config file consists of three parts:
 
 ### See also
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
+* [Structure of a Snipplet] (Structure of a Snipplet)
