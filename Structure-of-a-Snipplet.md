@@ -1,5 +1,5 @@
 The Config file consists of three parts:
-* Instance of the object view helper:
+* **Instance of the object view helper**:
   First of all you need a instance of the object view helper, to translate the snipplet into a html-input form. The default name for this is ```php $ofh ```, specified in the edit.php.
 
 * Name of the field in the object: 
