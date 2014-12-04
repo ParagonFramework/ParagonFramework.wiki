@@ -24,6 +24,7 @@ User Documentation Contents
                 * *Abstract*
                 * *Checkbox*
                 * ...
+                * *Wysiwyg*
         * *Wrapper*
             *Factory*
         * *AbstractWrapper*
