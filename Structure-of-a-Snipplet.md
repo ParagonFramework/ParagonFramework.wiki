@@ -38,7 +38,7 @@ The structure of a snipplet without any visual representation HTML tags could lo
         <?= $ofh->field("myDateTimeField") ?>
 
         <?= $ofh->field("myMultiSelectField",[
-                "label" => "asdf"
+                "label" => "myMultiSelectField"
         ]) ?>
 
         <?= $ofh->field("myTimeField") ?>
