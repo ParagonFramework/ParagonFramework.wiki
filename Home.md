@@ -1,7 +1,6 @@
-Welcome to Project Paragon Framework
+User Documentation Contents
 ---
 
-### User Documentation Contents
 #### Tutorial
 * Configuration
     * [Structure of the Configuration file](Structure of the Configuration file)
