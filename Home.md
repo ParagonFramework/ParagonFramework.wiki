@@ -19,6 +19,16 @@ User Documentation Contents
             * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
         * Models
             * [User](ParagonFramework_Models_User)
+        * ViewHelper
+            * CodeGenerator
+                * *Abstract*
+                * *Checkbox*
+                * ...
+        * *Wrapper*
+            *Factory*
+        * *AbstractWrapper*
         * [ConfigReader](ParagonFramework_ConfigReader)
         * [ConfigReaderView](ParagonFramework_ConfigReaderView)
+        * *PimcoreWrapper*
         * *Plugin*
+        * *ViewHelper*
