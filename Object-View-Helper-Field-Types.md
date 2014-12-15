@@ -43,8 +43,7 @@
 <?=  ?>
 ```
 
-<a name="input"></a>
-### Input
+<a name="input"></a> ### Input
 
 ##### Snipplet
 ```php
