@@ -13,9 +13,9 @@ User Documentation Contents
     * Controller
         * [ActionAdmin](ParagonFramework_Controller_ActionAdmin)
     * Exception
-        * *PermissionException*
+        * PermissionException
     * Helper
-        * *[AuthProvider](ParagonFramework_Helper_AuthProvider)*
+        * AuthProvider
     * Models
         * [User](ParagonFramework_Models_User)
     * ViewHelper/CodeGenerator
@@ -23,11 +23,11 @@ User Documentation Contents
         * Checkbox
         * ...
         * Wysiwyg
-    * *Wrapper*
-        * *[Factory](ParagonFramework_Wrapper_Factory)*
-    * *[AbstractWrapper](ParagonFramework_AbstractWrapper)*
+    * Wrapper
+        * Factory
+    * AbstractWrapper
     * [ConfigReader](ParagonFramework_ConfigReader)
     * [ConfigReaderView](ParagonFramework_ConfigReaderView)
-    * *[PimcoreWrapper](ParagonFramework_PimcoreWrapper)*
-    * *[Plugin](ParagonFramework_Plugin)*
+    * PimcoreWrapper
+    * Plugin
     * *[ViewHelper](ParagonFramework_ViewHelper)*
