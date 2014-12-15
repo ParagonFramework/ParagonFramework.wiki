@@ -3,7 +3,8 @@ User Documentation Contents
 
 #### Tutorial
 * [Structure of the Configuration file](Structure of the Configuration file)
-* [Structure of a Snipplet] (Structure of a Snipplet)
+* [Structure of a Snipplet](Structure of a Snipplet)
+* [Object View Helper Field Types](Object View Helper Field Types)
 
 #### Classes/methods
 * controllers
