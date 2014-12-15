@@ -43,8 +43,8 @@
 <?=  ?>
 ```
 
-<a name="input"></a> ### Input
-
+<a name="input"></a>
+### Input
 ##### Snipplet
 ```php
 <?=  ?>
@@ -66,7 +66,7 @@
 <?=  ?>
 ```
 
-<a name="Textarea"></a>
+<a name="textarea"></a>
 ### textarea
 
 ##### Snipplet
