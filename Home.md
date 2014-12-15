@@ -8,7 +8,7 @@ User Documentation Contents
 #### Classes/methods
 * controllers
     * [LoginController](ParagonFramework_LoginController)
-    * *[IndexController](ParagonFramework_IndexController)*
+    * [IndexController](ParagonFramework_IndexController)
 * lib/ParagonFramework
     * Controller
         * [ActionAdmin](ParagonFramework_Controller_ActionAdmin)
