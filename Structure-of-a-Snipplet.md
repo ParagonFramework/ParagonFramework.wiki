@@ -16,7 +16,8 @@ Last but not least this array contains all the parameters, which are going to be
 
 The structure of a snipplet without any visual representation HTML tags could look like this:
 ```php
-<?= $ofh->field("myTextareaField","myValue",["rows" => 10,"cols" => 50],["width" => 300,"height" => 120]) ?>
+<?= $ofh->field("myTextareaField","myValue",
+        ["rows" => 10,"cols" => 50],["width" => 300,"height" => 120]) ?>
 ```
 
 ### Example
