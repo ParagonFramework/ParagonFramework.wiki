@@ -81,16 +81,14 @@
 <?=  ?>
 ```
 
-<a name="wysiwyg"></a>
-### Wysiwyg
+### <a name="wysiwyg"></a>Wysiwyg
 
 ##### Snipplet
 ```php
 <?=  ?>
 ```
 
-<a name="select"></a>
-### Select
+### <a name="select"></a>Select
 
 ##### Snipplet
 ```php
