@@ -11,8 +11,7 @@
 ##### [Time](#time)
 ##### [Wysiwyg](#wysiwyg)
 
-<a name="checkbox"></a>
-### Checkbox
+### <a name="checkbox"></a>Checkbox
 
 ##### Snipplet
 ```php
