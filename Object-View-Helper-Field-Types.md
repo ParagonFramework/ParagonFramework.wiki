@@ -1,24 +1,10 @@
-### Table of Contents
-##### [Checkbox](#checkbox)
-##### [Date](#date)
-##### [Datetime](#datetime)
-##### [Image](#image)
-##### [Input](#input)
-##### [Multiselect](#multiselect)
-##### [Numeric](#numeric)
-##### [Select](#select)
-##### [Textarea](#textarea)
-##### [Time](#time)
-##### [Wysiwyg](#wysiwyg)
-
-### <a name="checkbox"></a>Checkbox
+### Checkbox
 
 ##### Snipplet
 ```php
 <?=  ?>
 ```
 
-<a name="date"></a>
 ### Date
 
 ##### Snipplet
@@ -26,7 +12,6 @@
 <?=  ?>
 ```
 
-<a name="datetime"></a>
 ### Datetime
 
 ##### Snipplet
@@ -34,7 +19,6 @@
 <?=  ?>
 ```
 
-<a name="image"></a>
 ### Image
 
 ##### Snipplet
@@ -42,14 +26,13 @@
 <?=  ?>
 ```
 
-<a name="input"></a>
 ### Input
+
 ##### Snipplet
 ```php
 <?=  ?>
 ```
 
-<a name="multiselect"></a>
 ### Multiselect
 
 ##### Snipplet
@@ -57,7 +40,6 @@
 <?=  ?>
 ```
 
-<a name="numeric"></a>
 ### Numeric
 
 ##### Snipplet
@@ -65,7 +47,6 @@
 <?=  ?>
 ```
 
-<a name="textarea"></a>
 ### textarea
 
 ##### Snipplet
@@ -73,7 +54,6 @@
 <?=  ?>
 ```
 
-<a name="time"></a>
 ### Time
 
 ##### Snipplet
@@ -81,14 +61,14 @@
 <?=  ?>
 ```
 
-### <a name="wysiwyg"></a>Wysiwyg
+### Wysiwyg
 
 ##### Snipplet
 ```php
 <?=  ?>
 ```
 
-### <a name="select"></a>Select
+### Select
 
 ##### Snipplet
 ```php
