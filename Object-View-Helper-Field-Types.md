@@ -107,7 +107,16 @@
 
 ##### HTML
 ```html
-
+<div class="checkbox">
+    <label>
+        <input type="hidden" name="objectField[finished]"
+               value="0">
+        <input type="checkbox" id="objectField-finished"
+               name="objectField[finished]"
+               value="1" style="">
+        finished
+    </label>
+</div>
 ```
 
 ### Image
