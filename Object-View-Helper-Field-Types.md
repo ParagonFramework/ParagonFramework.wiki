@@ -29,6 +29,8 @@
     style="">Lorem ipsum...</textarea>
 ```
 
+![Textarea](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/156000_863667156987048_8656994698581093160_n.png?oh=1325cc7f201e9c6c10a120461b5aad5a&oe=5541FC70&__gda__=1426189965_531586499e134aa1b5531c60c0610320)
+
 ### Wysiwyg
 
 ##### Snipplet
@@ -41,6 +43,8 @@
 ```html
 <div id="cke_objectField-description" class="cke_1 cke ..." ...>
 ```
+
+![WYSIWYG](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10846081_863667180320379_306182206485153193_n.png?oh=9560e698c23b43d4e47f12d944a93a8b&oe=5509AE18&__gda__=1430139729_1093cb86f41d4f4f277238872ef79bb6)
 
 ### Numeric
 
@@ -57,6 +61,8 @@
        name="objectField[batteryHours]"
        min="0" max="10" style="" value="2" checked="">
 ```
+
+![Input - Numeric](https://scontent-b-vie.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10847932_863667140320383_9025922162784192712_n.png?oh=7be2928cc6b503260e7487f01f122d68&oe=554468E2)
 
 ### Date
 
@@ -80,6 +86,8 @@
 </div>
 ```
 
+![Date](https://scontent-a-vie.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/1441261_863667103653720_8374719559437055616_n.png?oh=1dee07b62f732b8e575fb5b570110566&oe=550732AE)
+
 ### Time
 
 ##### Snipplet
@@ -100,6 +108,8 @@
     </span>
 </div>
 ```
+
+![Time](https://scontent-a-vie.xx.fbcdn.net/hphotos-xap1/v/t1.0-9/10846057_863667163653714_1544586122476134058_n.png?oh=25dd564b5b8367bdf59a77f98a125031&oe=55042425)
 
 ### Datetime
 
@@ -141,6 +151,8 @@
 </div>
 ```
 
+![DateTime](https://fbcdn-sphotos-e-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/s720x720/10410638_863667110320386_6264311517142022609_n.png?oh=f0c4208ca0503b9a79f35d3dd3ab85a1&oe=55459EE1&__gda__=1426141375_234ec98b36740e6ba68a3739f22e30b8)
+
 ### Checkbox
 
 ##### Snipplet
@@ -162,6 +174,8 @@
 </div>
 ```
 
+![Checkbox](https://scontent-b-vie.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10393942_863667093653721_4096925008069677326_n.png?oh=9c2d184430387837c49c6e4d914ce5dc&oe=55453EB0)
+
 ### Image
 
 ##### Snipplet
@@ -181,6 +195,8 @@
 </div>
 ```
 
+![Image](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xfp1/v/t1.0-9/10409671_863667116987052_8996460175193589756_n.png?oh=3209a5fc7cd1a8bcd4aa759516750cf2&oe=5504E8D4&__gda__=1426947165_9a87d3f5dd6650e554cb49d59513443f)
+
 ### Select
 
 ##### Snipplet
@@ -198,6 +214,8 @@
     <option value="2">Samsung</option>
 </select>
 ```
+
+![Select](https://scontent-b-vie.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10382148_863667146987049_1239509048709812152_n.png?oh=bf388bdb7e4c1acab6a50edcf65045f3&oe=55041EC4)
 ### Multiselect
 
 ##### Snipplet
@@ -218,6 +236,8 @@
     <option value="3" selected="">Big Screen</option>
 </select>
 ```
+
+![Multiselect](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/10385580_863667133653717_5745313766259342206_n.png?oh=79d3ab8955308b0da6f5b3f3b1c3bdda&oe=5544515C&__gda__=1427016502_be450cf66fbceb41b92105f2ebebd837)
 
 ### See also
 * [Structure of a Snipplet](Structure of a Snipplet)
