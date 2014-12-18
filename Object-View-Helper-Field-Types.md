@@ -22,7 +22,9 @@
 
 ##### HTML
 ```html
-
+<textarea class="form-control" id="objectField-shortText"
+    name="objectField[shortText]" width="300" height="120"
+    style="">Lorem ipsum...</textarea>
 ```
 
 ### Wysiwyg
@@ -35,7 +37,7 @@
 
 ##### HTML
 ```html
-
+<div id="cke_objectField-description" class="cke_1 cke ..." ...>
 ```
 
 ### Numeric
@@ -55,6 +57,21 @@
 ##### Snipplet
 ```php
 <?= $ofh->field("releaseDate", $this->product->releaseDate) ?>
+```
+
+##### HTML
+```html
+<div class="col-sm-4">
+    <div class="input-group date">
+        <input type="date" class="form-control"
+               id="objectField-releaseDate"
+               name="objectField[releaseDate]"
+               style="" value="2014-09-19">
+        <span class="input-group-addon">
+            <span class="glyphicon glyphicon-calendar"></span>
+        </span>
+    </div>
+</div>
 ```
 
 ### Time
@@ -114,7 +131,8 @@
 
 ##### HTML
 ```html
-<select id="objectField-manufacturer" name="objectField[manufacturer]"
+<select id="objectField-manufacturer"
+        name="objectField[manufacturer]"
         class="form-control" style="">
     <option value="0">HTC</option>
     <option value="1" selected="">Apple</option>
@@ -131,7 +149,15 @@
 
 ##### HTML
 ```html
-
+<select id="objectField-features"
+        name="objectField[features][]"
+        class="form-control" style=""
+        multiple="" multiselect="">
+    <option value="0">Changeable battery</option>
+    <option value="1" selected="">4G</option>
+    <option value="2" selected="">NFC</option>
+    <option value="3" selected="">Big Screen</option>
+</select>
 ```
 
 ### See also
