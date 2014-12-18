@@ -44,12 +44,16 @@
 
 ##### Snipplet
 ```php
-<?=  ?>
+<?= $ofh->field("batteryHours", $this->product->batteryHours,
+                ["min" => 0, "max" => 10]) ?>
 ```
 
 ##### HTML
 ```html
-
+<input type="number" class="form-control"
+       id="objectField-batteryHours"
+       name="objectField[batteryHours]"
+       min="0" max="10" style="">
 ```
 
 ### Date
@@ -78,19 +82,27 @@
 
 ##### Snipplet
 ```php
-<?=  ?>
+<?= $ofh->field("timeForUpdates", $this->product->timeForUpdates) ?>
 ```
 
 ##### HTML
 ```html
-
+<div class="input-group date">
+    <input type="time" class="form-control"
+           id="objectField-timeForUpdates"
+           name="objectField[timeForUpdates]"
+           style="" value="00:00">
+    <span class="input-group-addon">
+        <span class="glyphicon glyphicon-calendar"></span>
+    </span>
+</div>
 ```
 
 ### Datetime
 
 ##### Snipplet
 ```php
-<?=  ?>
+<?= $ofh->field("annoucedDateTime", $this->product->annoucedDateTime) ?>
 ```
 
 ##### HTML
