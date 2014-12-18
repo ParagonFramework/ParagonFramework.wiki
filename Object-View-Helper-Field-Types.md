@@ -12,6 +12,7 @@
        value="name/finished missing">
 ```
 
+##### Screenshot
 ![Input - Text](https://scontent-a-vie.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10411150_863667126987051_404846657255956750_n.png?oh=97e229941b15c59d610ec745cae237b1&oe=5544AC87)
 
 ### Textarea
