@@ -128,18 +128,13 @@
 
 ##### HTML
 ```html
-<div class="form-group">
-    <label for="objectField-image" class="col-sm-2 control-label">
-       image
-    </label>
-    <div class="col-sm-2">
-        <img src="/iphone6.png" width="100%">
-    </div>
-    <div class="col-sm-8">
-        <input type="file" class="form-control"
-               id="objectField-image" name="objectField[image]"
-               style="" value="/iphone6.png">
-    </div>
+<div class="col-sm-2">
+    <img src="/iphone6.png" width="100%">
+</div>
+<div class="col-sm-8">
+    <input type="file" class="form-control"
+           id="objectField-image" name="objectField[image]"
+           style="" value="/iphone6.png">
 </div>
 ```
 
