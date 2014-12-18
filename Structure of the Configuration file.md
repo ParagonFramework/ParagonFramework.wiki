@@ -1,5 +1,5 @@
 ### Structure
-The Config file consists of three parts:
+The Config file is located in the following folder: _/var/www/website/var/plugins/ParagonFramework/_ and consists of three parts:
 ##### 1. Provider:
   This section defines the desired authentication provider, this could be the provider of ParagonFramework. 
 ##### 2. Views: 
