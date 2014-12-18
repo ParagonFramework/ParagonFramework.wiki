@@ -22,7 +22,8 @@ The structure of a snipplet without any visual representation HTML tags could lo
 
 ### Example
 ```php
-<form class="form-horizontal" role="form" action="/plugin/ObjectForm/generic/save/id/<?= $object->getId() ?>">
+<form class="form-horizontal" role="form"
+      action="/plugin/ObjectForm/generic/save/id/<?= $object->getId() ?>">
 
         <?= $ofh->field("myWYSIWYGField",[
                 "width" => 300,
