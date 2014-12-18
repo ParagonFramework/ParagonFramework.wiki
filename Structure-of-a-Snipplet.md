@@ -1,4 +1,8 @@
 ### Structure
+
+##### Location
+All snipplets should be in the following location: _/var/www/website/var/plugins/ParagonFramework/templates_
+
 ##### Instance of the object view helper
 First of all you need a instance of the object view helper, to translate the snipplet into a HTML form input field. The default name for this is `$ofh `, specified in the file edit.php.
 
