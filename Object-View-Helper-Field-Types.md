@@ -26,7 +26,7 @@
 ```html
 <textarea class="form-control" id="objectField-shortText"
     name="objectField[shortText]" width="300" height="120"
-    style="">Lorem ipsum...</textarea>
+    style="">Hallo hier bin ich</textarea>
 ```
 
 ![Textarea](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/156000_863667156987048_8656994698581093160_n.png?oh=1325cc7f201e9c6c10a120461b5aad5a&oe=5541FC70&__gda__=1426189965_531586499e134aa1b5531c60c0610320)
