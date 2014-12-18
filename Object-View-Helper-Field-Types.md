@@ -82,7 +82,8 @@
 
 ##### Snipplet
 ```php
-<?= $ofh->field("timeForUpdates", $this->product->timeForUpdates) ?>
+<?= $ofh->field("timeForUpdates",
+                $this->product->timeForUpdates) ?>
 ```
 
 ##### HTML
@@ -102,7 +103,8 @@
 
 ##### Snipplet
 ```php
-<?= $ofh->field("annoucedDateTime", $this->product->annoucedDateTime) ?>
+<?= $ofh->field("annoucedDateTime",
+                $this->product->annoucedDateTime) ?>
 ```
 
 ##### HTML
