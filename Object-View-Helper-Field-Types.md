@@ -53,7 +53,7 @@
 <input type="number" class="form-control"
        id="objectField-batteryHours"
        name="objectField[batteryHours]"
-       min="0" max="10" style="">
+       min="0" max="10" style="" value="2" checked="">
 ```
 
 ### Date
