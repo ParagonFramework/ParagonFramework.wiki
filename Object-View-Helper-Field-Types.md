@@ -9,14 +9,16 @@
 
 ##### Snipplet
 ```php
-<?= $ofh->field("shortText", $this->product->shortText, ["width" => 300, "height" => 120]) ?>
+<?= $ofh->field("shortText", $this->product->shortText,
+                ["width" => 300, "height" => 120]) ?>
 ```
 
 ### Wysiwyg
 
 ##### Snipplet
 ```php
-<?= $ofh->field("description", $this->product->description, ["width" => 300, "height" => 120]) ?>
+<?= $ofh->field("description", $this->product->description,
+                ["width" => 300, "height" => 120]) ?>
 ```
 
 ### Numeric
@@ -71,7 +73,8 @@
 
 ##### Snipplet
 ```php
-<?= $ofh->field("features", $this->product->features, ["label" => "Smartphone Features"]) ?>
+<?= $ofh->field("features", $this->product->features,
+                ["label" => "Smartphone Features"]) ?>
 ```
 
 ### See also
