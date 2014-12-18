@@ -5,6 +5,12 @@
 <?= $ofh->field("status", $this->product->status) ?>
 ```
 
+##### HTML
+```html
+<input type="text" class="form-control" id="objectField-status"
+       name="objectField[status]" style="" value="name/finished missing">
+```
+
 ### Textarea
 
 ##### Snipplet
