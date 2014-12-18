@@ -107,7 +107,34 @@
 
 ##### HTML
 ```html
-
+<div class="form-group">
+    <label for="objectField-annoucedDateTime"
+           class="col-sm-2 control-label">
+        annoucedDateTime
+    </label>
+    <div class="col-sm-4">
+        <div class="input-group date">
+            <input type="date" class="form-control"
+                   id="objectField-annoucedDateTime"
+                   name="objectField[annoucedDateTime][]"
+                   style="" value="1970-01-01">
+            <span class="input-group-addon">
+                <span class="glyphicon glyphicon-calendar"></span>
+            </span>
+        </div>
+    </div>
+    <div class="col-sm-4">
+        <div class="input-group date">
+            <input type="time" class="form-control"
+                   id="objectField-annoucedDateTime"
+                   name="objectField[annoucedDateTime][]"
+                   style="" value="00:00">
+            <span class="input-group-addon">
+                <span class="glyphicon glyphicon-calendar"></span>
+            </span>
+        </div>
+    </div>
+</div>
 ```
 
 ### Checkbox
