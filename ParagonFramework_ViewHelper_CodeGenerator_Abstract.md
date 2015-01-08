@@ -4,4 +4,4 @@ ParagonFramework_ViewHelper_CodeGenerator_Abstract is the base class of all code
 ### Methods
 #### ParagonFramework_ViewHelper_CodeGenerator_Abstract::getHTML($name, $label, $value, $attributes, $styles)
 
-Generates an HTML tag according to the CodeGenerator class. 
+Generates a HTML tag according to the CodeGenerator class. 
