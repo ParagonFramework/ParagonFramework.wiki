@@ -3,7 +3,7 @@ The ViewHelper is instantiated with an object's ID.
 
 ### Methods
 
-``` ParagonFramework_ViewHelper::field($name, $value = "", $attributes = [], $styles = []) ```
+#### ParagonFramework_ViewHelper::field($name, $value = "", $attributes = [], $styles = [])
 
 This function generates a HTML tag according to the objects class. 
 	 
