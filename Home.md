@@ -20,7 +20,7 @@ User Documentation Contents
     * Models
         * [User](ParagonFramework_Models_User)
     * ViewHelper/CodeGenerator
-        * *[Abstract](ParagonFramework_ViewHelper_CodeGenerator_Abstract)*
+        * [Abstract](ParagonFramework_ViewHelper_CodeGenerator_Abstract)
         * Checkbox
         * ...
         * Wysiwyg
@@ -31,4 +31,4 @@ User Documentation Contents
     * [ConfigReaderView](ParagonFramework_ConfigReaderView)
     * PimcoreWrapper
     * Plugin
-    * *[ViewHelper](ParagonFramework_ViewHelper)*
+    * [ViewHelper](ParagonFramework_ViewHelper)
