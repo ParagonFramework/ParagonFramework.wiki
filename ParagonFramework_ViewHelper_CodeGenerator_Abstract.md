@@ -1,9 +1,7 @@
 ### Description
-Prepares the data for the index page.
-The [jqGrid](http://www.trirand.com/blog/) component is used for the index page.
+ParagonFramework_ViewHelper_CodeGenerator_Abstract is the base class of all code generator classes and defines the getHTML() method. Each code generator class is mapped by the pimcore's fieldtype. If a pimcore object uses a "Number" field, then there has to be a ParagonFramework_ViewHelper_CodeGenerator_Number class that generates the according HTML tag.
 
 ### Methods
+#### ParagonFramework_ViewHelper_CodeGenerator_Abstract::getHTML($name, $label, $value, $attributes, $styles)
 
-#### ParagonFramework_IndexController::indexAction()
-
-Loads products which have to be edited by the user from pimcore and sets the paginator. Checks for missing fields and sets the status accordingly.
+Generates an HTML tag according to the CodeGenerator class. 
