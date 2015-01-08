@@ -1,9 +1,14 @@
 ### Description
-Prepares the data for the index page.
-The [jqGrid](http://www.trirand.com/blog/) component is used for the index page.
+The ViewHelper is instantiated with an object's ID. 
 
 ### Methods
 
-#### ParagonFramework_IndexController::indexAction()
+#### ParagonFramework_ViewHelper::field($name, $value = "", $attributes = [], $styles = [])
 
-Loads products which have to be edited by the user from pimcore and sets the paginator. Checks for missing fields and sets the status accordingly.
+	 This function generates a HTML tag according to the objects class. 
+	 
+	 @param type $name
+	 @param type $value Default value of the generated HTML.
+	 @param type $attributes Additional attributes that should be added to the HTML tag.
+	 @param type $styles Styles that should be added to the HTML tag.
+	 @return type The generated HTML tag as output.
