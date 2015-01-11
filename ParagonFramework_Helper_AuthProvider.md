@@ -31,7 +31,8 @@ $result = $auth->authenticate($authAdapter);
 if (!$result->isValid())
 {
     // forward for invalid login
-    $this->forward("index", "login", "ParagonFramework", array("message" => "Invalid username or password"));
+    $this->forward("index", "login", "ParagonFramework",
+                   array("message" => "Invalid username or password"));
 }
 else
 {
