@@ -27,13 +27,5 @@ Changes the current role of the user.
 
 Returns the current Zend identity.
 
-#### Not implemented
-
-#### *ParagonFramework_Models_User::getRightsByProduct(Product)*
-
-eher getRightsByObject(), eventuell auch getRightsForProductsByCategory()
-
-#### *ParagonFramework_Models_User::getProductsByRole(Role)*
-
 ### See also
 * [ParagonFramework_Helper_AuthProvider](ParagonFramework_Helper_AuthProvider)
