@@ -54,3 +54,4 @@ The structure of a snipplet without any visual representation HTML tags could lo
 ### See also
 * [ParagonFramework_ConfigReader](ParagonFramework_ConfigReader)
 * [Structure of the Configuration file] (Structure of the Configuration file)
+* [Object View Helper Field Types](Object View Helper Field Types)
